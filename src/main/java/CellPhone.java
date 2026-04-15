@@ -6,7 +6,7 @@ private String carrier;
 private String phoneNumber;
 private String owner;
 
-public CellPhone(int SerialNumber, String model, String carrier, String phoneNumber, String owner) {
+public CellPhone() {
 
 this.serialNumber = 0;
 this.model = "";
@@ -14,6 +14,7 @@ this.carrier = "";
 this.phoneNumber = "";
 this.owner = "";
 }
+
 public int getSerialNumber() {
         return serialNumber;
 }
