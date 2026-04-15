@@ -59,22 +59,3 @@ public void dial(String phoneNumber) {
     System.out.println(this.owner + "'s phone is calling " + phoneNumber);
 }
 }
-
-//Step 1
-//Create a class named CellPhoneApplication and add the main() method.
-//Create a separate class named CellPhone. This class will be your blueprint for
-//creating CellPhone object instances. Similar to your own CellPhone!
-//The class should have the following data members (properties):
-//- serialNumber (ex: 1000000 - 9999999)
-//- model (ex: iPhone X)
-//- carrier (ex: AT&T)
-//- phoneNumber (ex: 800-555-5555)
-//- owner (ex: Dana Wyatt)
-//Add a parameterless constructor (a constructor without parameters). Provide the
-//following default values for all string data types in the constructor.
-//- serialNumber = 0
-//        - model = ""
-//        - carrier = ""
-//        - phoneNumber = ""
-//        - owner = ""
-//Provide getter and setter methods for all 5 data members
